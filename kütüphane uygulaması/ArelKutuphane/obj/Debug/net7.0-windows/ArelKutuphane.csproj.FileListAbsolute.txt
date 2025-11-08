@@ -1,0 +1,14 @@
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\bin\Debug\net7.0-windows\ArelKutuphane.exe
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\bin\Debug\net7.0-windows\ArelKutuphane.deps.json
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\bin\Debug\net7.0-windows\ArelKutuphane.runtimeconfig.json
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\bin\Debug\net7.0-windows\ArelKutuphane.dll
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\bin\Debug\net7.0-windows\ArelKutuphane.pdb
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\obj\Debug\net7.0-windows\ArelKutuphane.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\obj\Debug\net7.0-windows\ArelKutuphane.AssemblyInfoInputs.cache
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\obj\Debug\net7.0-windows\ArelKutuphane.AssemblyInfo.cs
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\obj\Debug\net7.0-windows\ArelKutuphane.csproj.CoreCompileInputs.cache
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\obj\Debug\net7.0-windows\ArelKutuphane.dll
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\obj\Debug\net7.0-windows\refint\ArelKutuphane.dll
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\obj\Debug\net7.0-windows\ArelKutuphane.pdb
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\obj\Debug\net7.0-windows\ArelKutuphane.genruntimeconfig.cache
+C:\Users\abdur\OneDrive\Masaüstü\emir\ArelKutuphane\obj\Debug\net7.0-windows\ref\ArelKutuphane.dll
